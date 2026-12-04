@@ -2,6 +2,9 @@
 public: true
 title: Move fast while maintaining quality with black box testing (talk)
 created: 2022-09-29
+updates:
+  - date: 2026-11-28
+    description: Talk transcript added
 ---
 
 # Move fast while maintaining quality with black box testing (talk)

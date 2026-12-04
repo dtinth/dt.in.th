@@ -4,6 +4,9 @@ public: true
 created: 2018-01-27
 aliases:
   - smells-in-react-apps
+updates:
+  - date: 2026-11-28
+    description: Talk transcript added
 ---
 
 # Smells in React Apps
