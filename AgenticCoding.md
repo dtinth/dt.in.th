@@ -8,6 +8,7 @@ My notes about agentic coding and coding agents:
 
 - [Gangprompting](Gangprompting)
 - [Prompting in Public](PromptingInPublic)
+- [Using kigou to make AI responses easier to scan](Kigou)
 
 Agentic coding tools I use (in order of usage amount):
 

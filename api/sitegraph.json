@@ -659,6 +659,8 @@
 				}
 			,	{	"link": "PromptingInPublic"
 				}
+			,	{	"link": "Kigou"
+				}
 			,	{	"link": "ClaudeCode"
 				}
 			]
@@ -2501,6 +2503,13 @@
 	,	"KSortableUniqueID":
 		{	"title": "K-sortable unique ID formats (and generator)"
 		,	"links": []
+		}
+	,	"Kigou":
+		{	"title": "Using kigou to make AI responses easier to scan"
+		,	"links":
+			[	{	"link": "AgenticCoding"
+				}
+			]
 		}
 	,	"LCH":
 		{	"title": "Using LCH colors"
